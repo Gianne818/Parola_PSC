@@ -12,7 +12,7 @@ from zoneinfo import ZoneInfo
 # Pass {"force": true} in a Lambda test event or run_pipeline(force=True) to
 # execute a one-off manual run even while daily predictions are disabled.
 # ==============================================================================
-ENABLE_DAILY_PREDICTIONS = True
+ENABLE_DAILY_PREDICTIONS = False
 
 # Lowest catch_probability stored in Supabase so users can adjust the map slider
 # down to 25% (default displayed threshold in the UI remains >= 50%).
